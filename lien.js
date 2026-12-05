@@ -1,4 +1,4 @@
-/* OVYRA — LIEN UNIQUE (ovyra.fr · ovyra.fr/tiktok · ovyra.fr/insta · ovyra.fr/youtube)
+/* OVYRA — LIEN UNIQUE (ovyragame.fr · ovyragame.fr/tiktok · ovyragame.fr/insta · ovyragame.fr/youtube)
    Chaque téléphone part vers SON store :
    - Android → Google Play, fiche personnalisée « reseaux » + suivi UTM (source = réseau) ;
    - iPhone hors UE → App Store ;
