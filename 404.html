@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ovyra</title>
+<script>
+/* Adresse inconnue (faute de frappe, ancien lien…) : on renvoie vers la bonne page du lien unique. */
+(function () {
+  var p = location.pathname.toLowerCase();
+  var cible = /insta|\/ig\b/.test(p) ? '/insta' : /tik/.test(p) ? '/tiktok' : /you|\/yt\b/.test(p) ? '/youtube' : '/';
+  location.replace(cible + location.search);
+})();
+</script>
+</head>
+<body style="background:#0f1a14;color:#f1ead8;font-family:sans-serif;text-align:center;padding:40px">
+<p><a href="/" style="color:#f2c14e">Ovyra</a></p>
+</body>
+</html>
