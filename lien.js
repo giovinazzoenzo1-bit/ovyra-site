@@ -2,14 +2,15 @@
    Chaque téléphone part vers SON store :
    - Android → Google Play, fiche personnalisée « reseaux » + suivi UTM (source = réseau) ;
    - iPhone hors UE → App Store ;
-   - iPhone dans l'UE (deviné par le fuseau horaire) → « Bientôt sur iPhone » + liste « Préviens-moi » (e-mail) ;
+   - iPhone dans l'UE : App Store depuis le 06/12/2026 (réglage à true). À false (si Apple rebloquait l'UE) :
+     « Bientôt sur iPhone » + liste « Préviens-moi » (e-mail), fuseau horaire pour deviner l'UE ;
    - ordinateur → boutons.
    Source : ?s= (prioritaire) > data-source de la page (tiktok.html…) > devinée (navigateur Instagram / TikTok…).
    ?m= support (« bio » par défaut) · ?c= campagne (facultatif).
 
-   ⚠️ LE JOUR OÙ L'APP STORE S'OUVRE EN FRANCE / UE (vérification DSA d'Apple) : IPHONE_EUROPE_OUVERT = true. */
+   ✅ 06/12/2026 : App Store ouvert en France / UE (vérification DSA d'Apple faite) → réglage IPHONE_EUROPE_OUVERT à true. */
 (function () {
-  var IPHONE_EUROPE_OUVERT = false;
+  var IPHONE_EUROPE_OUVERT = true; /* 06/12/2026 : DSA vérifié par Apple, vitrine France confirmée (iTunes Lookup FR = 1) */
   var APPLE_PT = ''; /* jeton fournisseur des liens de campagne App Store Connect (facultatif) : active le suivi ct= */
 
   var PAQUET = 'com.ovyragame.app';
